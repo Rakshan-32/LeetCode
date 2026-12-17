@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0180-consecutive-numbers](https://github.com/Rakshan-32/LeetCode/tree/master/0180-consecutive-numbers) |
 | [0184-department-highest-salary](https://github.com/Rakshan-32/LeetCode/tree/master/0184-department-highest-salary) |
 | [0197-rising-temperature](https://github.com/Rakshan-32/LeetCode/tree/master/0197-rising-temperature) |
+| [1174-immediate-food-delivery-ii](https://github.com/Rakshan-32/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 ## Prime Factorization
 |  |
 | ------- |
