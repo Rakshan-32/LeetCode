@@ -443,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0184-department-highest-salary](https://github.com/Rakshan-32/LeetCode/tree/master/0184-department-highest-salary) |
 | [0197-rising-temperature](https://github.com/Rakshan-32/LeetCode/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/Rakshan-32/LeetCode/tree/master/0584-find-customer-referee) |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/Rakshan-32/LeetCode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [1174-immediate-food-delivery-ii](https://github.com/Rakshan-32/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1527-patients-with-a-condition](https://github.com/Rakshan-32/LeetCode/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/Rakshan-32/LeetCode/tree/master/1667-fix-names-in-a-table) |
