@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/Rakshan-32/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1484-group-sold-products-by-the-date](https://github.com/Rakshan-32/LeetCode/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/Rakshan-32/LeetCode/tree/master/1527-patients-with-a-condition) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Rakshan-32/LeetCode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1667-fix-names-in-a-table](https://github.com/Rakshan-32/LeetCode/tree/master/1667-fix-names-in-a-table) |
 ## Prime Factorization
 |  |
