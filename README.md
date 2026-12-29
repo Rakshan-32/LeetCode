@@ -446,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/Rakshan-32/LeetCode/tree/master/0584-find-customer-referee) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Rakshan-32/LeetCode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0607-sales-person](https://github.com/Rakshan-32/LeetCode/tree/master/0607-sales-person) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/Rakshan-32/LeetCode/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1174-immediate-food-delivery-ii](https://github.com/Rakshan-32/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1484-group-sold-products-by-the-date](https://github.com/Rakshan-32/LeetCode/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/Rakshan-32/LeetCode/tree/master/1527-patients-with-a-condition) |
