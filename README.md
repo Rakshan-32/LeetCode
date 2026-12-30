@@ -454,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/Rakshan-32/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1211-queries-quality-and-percentage](https://github.com/Rakshan-32/LeetCode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Rakshan-32/LeetCode/tree/master/1251-average-selling-price) |
+| [1321-restaurant-growth](https://github.com/Rakshan-32/LeetCode/tree/master/1321-restaurant-growth) |
 | [1484-group-sold-products-by-the-date](https://github.com/Rakshan-32/LeetCode/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/Rakshan-32/LeetCode/tree/master/1527-patients-with-a-condition) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Rakshan-32/LeetCode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
