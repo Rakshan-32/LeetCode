@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/Rakshan-32/LeetCode/tree/master/0547-number-of-provinces) |
 | [1377-frog-position-after-t-seconds](https://github.com/Rakshan-32/LeetCode/tree/master/1377-frog-position-after-t-seconds) |
+| [1791-find-center-of-star-graph](https://github.com/Rakshan-32/LeetCode/tree/master/1791-find-center-of-star-graph) |
 ## Design
 |  |
 | ------- |
